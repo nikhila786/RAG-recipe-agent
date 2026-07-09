@@ -1,0 +1,12 @@
+
+Recipe Name,Ingredients,Instructions,Category
+Egg Curry,"egg,onion,tomato","Boil eggs. Fry onion and tomato. Add spices. Mix eggs and cook.",Non-Veg
+Egg Bhurji,"egg,onion,green chilli","Scramble eggs with onion and green chilli. Cook until done.",Non-Veg
+Tomato Soup,"tomato,pepper,salt","Boil tomatoes. Blend and season with pepper and salt.",Veg
+Veg Fried Rice,"rice,carrot,beans","Cook rice. Stir-fry vegetables. Mix with rice and season.",Veg
+Paneer Curry,"paneer,onion,tomato","Cook onion and tomato with spices. Add paneer and simmer.",Veg
+Chicken Curry,"chicken,onion,tomato","Cook chicken with onion, tomato, and spices until tender.",Non-Veg
+Mushroom Curry,"mushroom,onion,tomato","Saute onion and tomato. Add spices and mushrooms. Cook until tender.",Veg
+Vegetable Pulao,"rice,carrot,beans,peas","Saute vegetables with spices. Add rice and water. Cook until fluffy.",Veg
+Fish Curry,"fish,onion,tomato","Cook onion and tomato with spices. Add fish and simmer until cooked.",Non-Veg
+Dal Tadka,"dal,onion,tomato","Boil dal. Prepare onion-tomato tempering with spices. Mix and simmer.",Veg
